@@ -1,0 +1,234 @@
+<!-- step1) we start by creating folder assets : to download all assets present on the original website to be cloned : create images and videos files in it & save the images and videos to be used form the website there : you can get them from "INSPECT" on netflix website : we take svg of logo and save in images assets in "logo.svg" file. : go on inspect and hover to get background on top : when a popup appears there use the link there to open in new tab and then right click > save image as > save in images folder in assets. Download the videos there too similalry using inspect to get the link & save in videos folder in assets -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- step53: go on netflix website > view page source > ctrl+f > search "title" > copy paste here. -->
+    <!-- step54: Search : https://www.netflix.com/in/ and after that put there ..../favicon.ico : save image in same folder where index.html is : reload and now it will appear along with titl in browser : if not working you can put this too : <link rel="icon" href="favicon.ico" type="image/x-icon">-->
+    <title>Netflix India – Watch TV Shows Online, Watch Movies Online</title>
+    <!-- step2 : link the css file using "link:css > enter" -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- create div for the background image -->
+    <div class="main">
+      <!-- step7 : we now make the navbar -->
+      <!-- step20: removed red background that was given just for help -->
+      <!-- step21: we can fill the logo with color by going in "logo.svg" > right click > open with > text editor > fill="red" write in svg there. -->
+
+      <nav>
+        <!--style="background-color: red;"-->
+        <!-- step11: can give style for red bg color initially to understand whats going on : will remove later-->
+        <!-- I am nav -->
+        <!--step 8: but its coming sepeartely on banner: we want to come over the background image : so next step. -->
+        <!-- step12: comment out "i am navbar" it was for reference and now we add logo of navbar and the buttons that has to be there in the navbar. -->
+        <span><img src="assets/images/logo.svg" alt="" /></span>
+        <!-- step13 : keep it div only ; not span as we will later make it flexbox only -->
+        <div>
+          <!-- step55: you may add svg for down-arrow in button here & may adjust/change the padding in the button made earlier using css here ; accordingly aftercthat to adjust it in css. -->
+          <button class="btn">
+            English
+          </button>
+          <!-- step49 : add class here to style : btn is the common clas swith all buttons -->
+          <button class="btn btn-red1">Sign In</button>
+        </div>
+      </nav>
+      <!-- step5 : create a box in order to write something over the background image that we have put. -->
+      <div class="box"></div>
+      <!-- step25: We can't put the other texts above the background-image inside the div.box as its positioned absolute to be stuck at top only with 0px space from top: so everything will start to be written form above there : but we want text at somewhat centre of the background image: so we put in new div named "hero" class lets say. -->
+      <div class="hero">
+        <!-- step26: put the three lines in three different elements and later position it using flexbox.-->
+        <div>Unlimited movies,</div>
+        <div>TV shows and</div>
+        <div>more</div>
+        <div>Starts at ₹149. Cancel at any time.</div>
+        <div>
+          Ready to watch? Enter your email to create or restart your membership.
+        </div>
+
+        <!-- step40: now for the email-address input lets do in a new div inside the overall div ".main" -->
+        <div class="hero-buttons">
+          <!-- PUT STYLE="COLOR:WHITE" TO HAVE TYPING TEXT WHITE AND STILL MAINTAINING PLACE HOLDER COLOR THAT WAS SET GRAY IN THE CSS HERE. -->
+          <input type="text" placeholder="Email address" style="color: white" />
+          <!-- step50 : add class here to style -->
+          <button class="btn btn-red2">Get Started &gt;</button> <!--&gt; used for ">" symbol-->
+          <!-- step41: appears too large without giving any style only : see next step in css. -->
+        </div>
+      </div>
+      <!-- step46: we now create the gray seperation between the differnet sections that we have in netflix : its coming extra out : not exact border : so see next step now in css. -->
+      <div class="seperation"></div>
+    </div>
+
+    <!-- step57: create the sections present below it. -->
+    <section class="first">
+      <!-- step58: put text in div -->
+      <!-- step66: put the two texts in two divs (divs used not spans as these are block elements: comes to next line after the other , like we have in the wwebsite too) to style them come in 2 different fonts like the website. -->
+      <div>
+        <div>Enjoy on your TV</div>
+        <div>
+          Watch on smart TVs, PlayStation, Xbox, Chromecast,Apple TV, Blu-ray
+          players and more.
+        </div>
+      </div>
+      <!-- step59: put image in another div with class: secImage i.e. section_image -->
+      <div class="secImg">
+        <img src="assets/images/image1.png" alt="" />
+        <!-- step60: put video now here to be put there -->
+        <!-- step61: we now want it to "autoplay" and "loop" too , and VIDEO DOESN'T AUTOPLAY TILL YOU MAKE BROWSER AS MUTED : SO PUT IT MUTED TOO : HERE. -->
+        <video src="assets/videos/video2.m4v" autoplay loop muted></video>
+      </div>
+    </section>
+    <!-- step68: make another seperation after this section ends for the next sections : and lets keep "first" class common in them so that some similarities made in ".first" is auto applied to them. -->
+    <div class="seperation"></div>
+    <!-- step69: here image was first so same as first , but now img part first then text. -->
+    <section class="first second">
+      <div class="secImg">
+        <img src="assets/images/image2.jpg" alt="" />
+      </div>
+      <div>
+        <div>Download your shows to watch offline</div>
+        <div>
+          Save your favourites easily and always have something to watch.
+        </div>
+      </div>
+    </section>
+    <div class="seperation"></div>
+
+    <section class="first third">
+      <div>
+        <div>Watch everywhere</div>
+        <div>
+          Stream unlimited movies and TV shows on your phone, tablet, laptop,
+          and TV.
+        </div>
+      </div>
+      <div class="secImg">
+        <img src="assets/images/image1.png" alt="" />
+        <video src="assets/videos/video1.m4v" autoplay loop muted></video>
+      </div>
+    </section>
+    <div class="seperation"></div>
+    <!-- step70: it was same as second section so we just copy pasted with image changed here. -->
+    <section class="first second">
+      <div class="secImg">
+        <img src="assets/images/image3.png" alt="" />
+      </div>
+      <div>
+        <div>Download your shows to watch offline</div>
+        <div>
+          Save your favourites easily and always have something to watch.
+        </div>
+      </div>
+    </section>
+    <div class="seperation"></div>
+    <!-- step71: now lets make the FAQs part in new section. -->
+    <section class="faq">
+      <h2>Frequently Asked Questions</h2>
+      <!-- step72: box created for the different boxes containing the faqs questions : named it different as "box" has already been used earlier somewhere else too. -->
+      <div class="faqbox">
+        <!-- step73: span used as we want it to be in a single line : maybe can use "div" also try it.  -->
+        <span>What is Netflix?</span>
+        <!-- step74: go to "hugeicons.pro" and get plus icon for the box and paste the svg here : OR like this save svg in assets file and use as image here. -->
+        <img class="hi" src="assets/images/plus.svg" alt="" />
+      </div>
+      <!-- step83: repliacte the boxes for different FAQs now. -->
+      <div class="faqbox">
+        <span>How much does Netflix cost?</span>
+        <img class="hi" src="assets/images/plus.svg" alt="" />
+      </div>
+      <div class="faqbox">
+        <span>Where can I watch?</span>
+        <img class="hi" src="assets/images/plus.svg" alt="" />
+      </div>
+      <div class="faqbox">
+        <span>How do I cancel?</span>
+        <img class="hi" src="assets/images/plus.svg" alt="" />
+      </div>
+      <div class="faqbox">
+        <span>What can I watch on Netflix?</span>
+        <img class="hi" src="assets/images/plus.svg" alt="" />
+      </div>
+      <div class="faqbox">
+        <span>Is Netflix good for kids?</span>
+        <img class="hi" src="assets/images/plus.svg" alt="" />
+      </div>
+      <div class="again">
+        <div>
+          Ready to watch? Enter your email to create or restart your membership.
+        </div>
+        <div class="buttons_again">
+          <input
+            class="placeholder_again"
+            type="text"
+            placeholder="Email address"
+            style="color: white"
+          />
+          <button class="btn btn-red2">Get Started ></button>
+        </div>
+      </div>
+    </section>
+    <div class="seperation_last"></div>
+
+    <!-- step91: we'll now make the footer of the webpage We'll make the footer as grid as it has 4 columns in desktop mode and like in orginal website we want it to convert to 2 columns when device's size decreases and becomes mobile phone's size. So, its better to make it a grid and change it form 4 to 2 columns easily using media query later if its a grid. -->
+    <footer>
+      <!-- Step95: write this line there outside the grid as we dont want it to be part of the grid by logic. -->
+      <!-- we have kept it in a "span" so that styles can be applied on it specifically by mentioning "span" when styling it in the CSS. -->
+      <!-- step103: done in continuation to/as told in step102 in the .css file there : made it div from its initial tag "span" and give it some class_name in order to distinguish it from others and be able to style it specifically using thta class_name in the .css document/file. -->
+      <!-- <span>Questions? Call 000-800-919-1743</span> -->
+      <div class="questions">Questions? Call 000-800-919-1743</div>
+      <!-- step93: we write all 4 columns of grid in terms of "div" in each div and let them have a common class. -->
+      <!-- step96: now since above line is not part of grid we can't have "footer" as grid , so lets have class ".foooter" for grid , so put it here and change  css name to ".footer" too from just "footer". -->
+      <div class="footer">
+        <div class="footer-item">
+          <a href="faq">FAQ</a>
+          <a href="faq">Investor Relations</a>
+          <a href="faq">Privacy</a>
+          <a href="faq">Speed Test</a>
+        </div>
+
+        <div class="footer-item">
+          <a href="faq">Help Centre</a>
+          <a href="faq">Jobs</a>
+          <a href="faq">Cookie Preferences</a>
+          <a href="faq">Legal Notices</a>
+        </div>
+        <div class="footer-item">
+          <a href="faq">Account</a>
+          <a href="faq">Ways to Watch</a>
+          <a href="faq">Corporate Information</a>
+          <a href="faq">Only on Netflix</a>
+        </div>
+
+        <div class="footer-item">
+          <a href="faq">Media Centre</a>
+          <a href="faq">Terms of Use</a>
+          <a href="faq">Contact Us</a>
+        </div>
+        <div>
+            <!-- step106: we add the "English" button made above again here: like present in/on the original website too : and then design it in the .css file there in step107 : you can go and see there now !!😊😁 -->
+          <button class="btn_again">
+            English
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="white"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M6 9l6 6 6-6"
+                stroke="white"
+                stroke-width="2"
+                fill="none"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <!-- step108: add the bottom two lines present there on the original website too and design its padding and all in the next step in .css file. -->
+      <div class="bottom1">Netflix India</div>
+      <div class="bottom2">This page is protected by Google reCAPTCHA to ensure you're not a bot. <a href="">Learn more.</a></div>
+    </footer>
+  </body>
+</html>
